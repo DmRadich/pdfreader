@@ -1,0 +1,25 @@
+{
+    "title": "Invoice FTM - International",
+    "fields": [
+        {
+            "name": "company",
+            "label": "Company name",
+            "type": "text"
+        },
+        {
+            "name": "date",
+            "label": "Invoice date",
+            "type": "date"
+        },
+        {
+            "name": "iban",
+            "label": "IBAN",
+            "type": "text"
+        },
+        {
+            "name": "swift",
+            "label": "SWIFT",
+            "type": "text"
+        }
+    ]
+}

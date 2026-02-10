@@ -1,0 +1,15 @@
+{
+    "title": "Invoice FTM",
+    "fields": [
+        {
+            "name": "company",
+            "label": "Company name",
+            "type": "text"
+        },
+        {
+            "name": "date",
+            "label": "Invoice date",
+            "type": "date"
+        }
+    ]
+}
